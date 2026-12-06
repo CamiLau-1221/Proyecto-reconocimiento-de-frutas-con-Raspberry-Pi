@@ -1,0 +1,4 @@
+# OpenCV, NumPy y Picamera2 se instalan mediante apt (ver README).
+# Ultralytics descarga el modelo yolo11n.pt durante el primer uso.
+# Para modelos ONNX se usa ONNX Runtime (instalación opcional).
+ultralytics>=8.3,<9
